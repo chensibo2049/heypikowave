@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff9ec">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="x-dns-prefetch-control" content="off">
+  <title data-en="Piko Wave · Last Train Notes">熊宝 / Piko Wave · 末班车笔记</title>
+  <link rel="icon" type="image/webp" href="avatar.webp">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="site.js"></script>
+</head>
+<body id="top">
+  <header class="masthead wrap">
+    <div class="brand">
+      <img src="avatar.webp" alt="" width="256" height="256">
+      <span data-en="Piko Wave">熊宝 / Piko Wave</span>
+    </div>
+    <div class="languages" role="group" aria-label="页面语言" data-label="Page language" hidden>
+      <button type="button" data-language="zh-CN" aria-pressed="true" aria-label="中文" data-label="Chinese" data-en="ZH">中</button>
+      <button type="button" data-language="en" aria-pressed="false" aria-label="英文" data-label="English">EN</button>
+    </div>
+  </header>
+  <main class="wrap">
+    <figure class="scene">
+      <picture>
+        <source media="(max-width: 35rem)" srcset="bay.webp" width="1000" height="500">
+        <img src="night.webp" width="1500" height="500" fetchpriority="high"
+             alt="窗外，列车沿海湾驶过。熊宝和两个小助手在台灯下写代码。"
+             data-alt="A train rounds the bay outside. Piko and two tiny helpers code by lamplight.">
+      </picture>
+      <figcaption lang="en">
+        <svg viewBox="0 0 36 32" aria-hidden="true"><path d="M14 3Q15 16 27 17Q15 18 14 31Q12 18 1 17Q12 16 14 3M29 0Q30 6 36 7Q30 8 29 14Q28 8 22 7Q28 6 29 0"/></svg>
+        One panda. Many agents.
+      </figcaption>
+    </figure>
+    <div class="intro">
+      <div>
+        <h1><span data-en="Humanities major.">文科生，</span><span class="punchline" data-en="I code out loud.">靠嘴写代码。</span></h1>
+        <p class="bio"><span data-en="I build products with a crew of AI assistants. ">我带着一群 AI 助手做产品。</span><span data-en="I’ll show you what works and write about what flops.">做成了给你看，翻车了也写。</span></p>
+      </div>
+      <nav aria-label="主页导航" data-label="Home navigation">
+        <a class="action primary" href="https://x.com/HeyPikoWave" target="_blank" rel="noopener noreferrer">
+          <span data-en="Find me on X">去 X 找我</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="action" href="#notes">
+          <span data-en="Last Train Notes">末班车笔记</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v17m-7-7 7 7 7-7"/></svg>
+        </a>
+      </nav>
+    </div>
+    <section id="notes" tabindex="-1" aria-labelledby="station">
+      <div class="route">
+        <svg class="train" viewBox="0 0 40 44" aria-hidden="true">
+          <path d="m12 33-6 8m22-8 6 8M9 38h22"/>
+          <rect x="4" y="3" width="32" height="31" rx="8" fill="currentColor"/>
+          <path d="M9 13q0-2 2-2h18q2 0 2 2v8H9zM17 7h6" fill="var(--paper)" stroke="var(--paper)"/>
+          <path d="M20 11v10"/>
+          <g fill="var(--sun)" stroke="none"><circle cx="11" cy="28" r="2.5"/><circle cx="29" cy="28" r="2.5"/></g>
+        </svg>
+        <h2 id="station" data-en="Last Train Notes">末班车笔记</h2>
+        <span class="track" aria-hidden="true"><i></i></span>
+      </div>
+      <article>
+        <details>
+          <summary>
+            <span class="headline">
+              <strong data-en="When does the last train leave? I hope the AI can’t tell me.">末班车几点开？这题我希望 AI 答不出来。</strong>
+              <span class="deck" data-en="How I’d test a quiz maker with a timetable that’s missing one line.">假如让 AI 做个出题工具，我会拿一张缺了一行的时刻表去验收。</span>
+            </span>
+            <span class="expand" aria-hidden="true"></span>
+          </summary>
+          <div class="story">
+            <p data-en="Say I ask my AI crew to build a little tool. Paste in one page of reading and get three questions, each with an answer and a quote to back it up. I’ve got one job left. Would I trust this thing to write a quiz?">假设我让几个 AI 助手做个小工具。贴一页材料进去，出三道题，每题带答案，还得划出原文里哪句话能作证。轮到我验收了，我得想想，这三道题敢不敢拿给人做？</p>
+            <p data-en="I’d start with a station notice I wrote myself. Short enough to fit on a ticket.">我会自己写张站台告示。字少点，一张车票背面就能抄完。</p>
+            <blockquote data-en="This Friday only, the last train to the bay will depart ten minutes later than usual. Boarding moves from Platform 2 to Platform 4. Tickets already sold are still valid.">仅本周五，开往海湾的末班车推迟十分钟发车。乘车地点由二号站台改到四号站台。已购车票仍然有效。</blockquote>
+            <p data-en="Before I hit Generate, I’d jot down three perfectly good questions. How long is the delay? Which platform do I need? Can I use my old ticket? Then I’d write one in the margin and circle it twice. What time does the train leave?">点生成之前，我先在纸上写三道能出的题。晚开多久？去哪儿等车？手里的票还能用吗？然后在边上写一道，画两个圈。<strong>末班车几点开？</strong></p>
+            <p data-en="If the tool says 11:10 p.m. and underlines “ten minutes later,” I’d send it back. Ten minutes later than what? I’d happily accept “You can’t tell from this notice.” That’s a better reading question than any of my three.">要是它答「晚上十一点十分」，还特别认真地给「推迟十分钟」画了下划线，我就得打回去。比几点晚十分钟啊？倒是有个答案我很喜欢。<em>光看这张告示，没法知道。</em>这题比我那三道都像阅读理解。</p>
+            <p data-en="Now I’d put the missing line back. “The last train normally leaves at 11:55 p.m.” I’d ask for the departure time as one of the three questions. The answer has to be 12:05 a.m. on Saturday. If it says Friday, I’m a whole day early.">接着我把缺的那行补上。「末班车平时每晚 23:55 发车。」这回我会指定三道里有一道问发车时间。答案得是<strong>周六凌晨 00:05</strong>。要是写成周五凌晨，我可就早到了一整天。</p>
+            <p data-en="One last edit. Make the delay eleven minutes. I want 12:06 a.m., the same platform and the same valid ticket. Then I’d delete the line about 11:55 and try again. Does the tool still think it knows the time?">最后再捣个乱，把「十分钟」改成「十一分钟」。车该 00:06 开，站台和车票可别跟着变。再把 23:55 那一行删掉，看看它还敢不敢报点。</p>
+            <p data-en="I’d save those scraps of paper. Next time an assistant says “Fixed it,” I can run the same little test myself. I know exactly which train I’m supposed to catch.">这几张小纸条我会留着。下次哪个助手说「修好了」，我一个人就能再验一遍。反正这趟车该几点走，我心里有数。</p>
+          </div>
+        </details>
+      </article>
+    </section>
+  </main>
+  <footer class="wrap">
+    <div class="handle">
+      <span id="account" dir="ltr">@HeyPikoWave</span>
+      <button id="copy" type="button" aria-label="复制 X 用户名" data-label="Copy X handle" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M15 5a2 2 0 0 0-2-2H6a3 3 0 0 0-3 3v7a2 2 0 0 0 2 2"/></svg>
+      </button>
+      <span role="status" id="feedback"></span>
+    </div>
+    <a href="#top"><span data-en="Back to top">回到顶部</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V4m-7 7 7-7 7 7"/></svg></a>
+  </footer>
+</body>
+</html>
