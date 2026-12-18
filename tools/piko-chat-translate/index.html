@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff9ec">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="x-dns-prefetch-control" content="off">
+  <title data-en="Piko Chat Translate · Piko Wave">熊宝聊译 / Piko Chat Translate · 熊宝 Piko Wave</title>
+  <meta name="description" content="熊宝聊译（Piko Chat Translate）是熊宝的独立小作品，当前适配 TwoStrangers：你打中文，译文自动发出；对方的消息保留原文，下方附简中译文。待译文本会发给 Google。非官方作品。" data-en-content="Piko Chat Translate is an independent project by Piko Wave, currently adapted for TwoStrangers: type in Chinese and the translation is sent. Incoming messages keep their original text with Simplified Chinese underneath. Text to translate is sent to Google. Not official.">
+  <link rel="icon" type="image/webp" href="../../avatar.webp">
+  <link rel="stylesheet" href="../../style.css">
+  <link rel="stylesheet" href="page.css">
+  <script defer src="page.js"></script>
+</head>
+<body id="top" class="tool-page">
+  <header class="masthead wrap">
+    <a class="brand" href="../../" aria-label="熊宝 / Piko Wave — 回主页" data-label="Piko Wave — back to home">
+      <img src="../../avatar.webp" alt="" width="256" height="256">
+      <span data-en="Piko Wave">熊宝 / Piko Wave</span>
+    </a>
+    <div class="languages" role="group" aria-label="页面语言" data-label="Page language" hidden>
+      <button type="button" data-language="zh-CN" aria-pressed="true" aria-label="中文" data-label="Chinese" data-en="ZH">中</button>
+      <button type="button" data-language="en" aria-pressed="false" aria-label="英文" data-label="English">EN</button>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <nav class="crumbs" aria-label="面包屑导航" data-label="Breadcrumb">
+      <a class="back-link" href="../../">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg>
+        <span data-en="Back to Piko Wave">回熊宝主页</span>
+      </a>
+      <span class="crumb-sep" aria-hidden="true">/</span>
+      <span data-en="Works">作品</span>
+      <span class="crumb-sep" aria-hidden="true">/</span>
+      <span aria-current="page" data-en="Piko Chat Translate">熊宝聊译</span>
+    </nav>
+
+    <section class="tool-hero" aria-labelledby="tool-title">
+      <div class="tool-copy">
+        <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span><span data-en="Independent project · Small tool">独立作品 · 小工具</span></p>
+        <h1 class="tool-name" id="tool-title">
+          <span class="tool-name-main"><span class="tool-name-ink" data-en="Piko Chat ">熊宝</span><span class="tool-name-accent" data-en="Translate">聊译</span></span>
+          <span class="tool-name-alt tool-name-alt-en" lang="en">Piko Chat Translate</span>
+          <span class="tool-name-alt tool-name-alt-zh" lang="zh-CN">熊宝聊译</span>
+        </h1>
+        <p class="tool-lead" data-en="Type in Chinese, and it goes out in their language. What they send stays as written, with a line of Simplified Chinese underneath.">你打中文，发出去自动变成对方的语言；对方发来的消息保留原文，下面多一行简中译文。</p>
+        <ol class="steps">
+          <li>
+            <span class="no" aria-hidden="true">1</span>
+            <div>
+              <span class="step-title" data-en="You type in Chinese">你输入中文</span>
+              <p data-en="Type as usual in the chat box — no need to translate it yourself first.">在聊天框里照常打字，不用先自己翻一遍。</p>
+            </div>
+          </li>
+          <li>
+            <span class="no" aria-hidden="true">2</span>
+            <div>
+              <span class="step-title" data-en="The translation is sent">译文发送</span>
+              <p data-en="It turns your words into their language, then sends them for you.">自动译成对方的语言，再替你发出去。</p>
+            </div>
+          </li>
+          <li>
+            <span class="no" aria-hidden="true">3</span>
+            <div>
+              <span class="step-title" data-en="Their message, plus Simplified Chinese">收到原文，下附简中</span>
+              <p data-en="Their words stay exactly as written, with a line of Simplified Chinese added below.">对方的消息原样保留，下面多一行简体中文译文。</p>
+            </div>
+          </li>
+        </ol>
+        <div class="tool-actions">
+          <a class="action primary" href="#demo">
+            <span data-en="See the sample">看示例对话</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-7-7 7 7 7-7"/></svg>
+          </a>
+          <a class="action" href="../../">
+            <span data-en="Back to Piko’s site">回个人站反馈</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg>
+          </a>
+        </div>
+        <ul class="facts" aria-label="作品信息" data-label="Project facts">
+          <li data-en="Adapted for TwoStrangers">当前适配 TwoStrangers</li>
+          <li data-en="Independent · Not official">独立作品 · 非官方</li>
+          <li data-en="Text to translate goes to Google">待译文本会发给 Google</li>
+        </ul>
+      </div>
+
+      <div class="demo" id="demo">
+        <div class="chat" role="group" aria-label="虚构示例对话" data-label="Fictional sample conversation">
+          <div class="chat-top">
+            <span class="chat-avatar" aria-hidden="true">M</span>
+            <span class="chat-who">
+              <strong>Mia</strong>
+              <span data-en="Fictional friend">虚构的朋友</span>
+            </span>
+            <span class="chat-flag" data-en="Fictional sample">虚构示例</span>
+          </div>
+          <ol class="chat-log">
+            <li class="msg them" data-msg>
+              <p class="msg-meta"><span class="no" aria-hidden="true">3</span><span data-en="Received · original + Simplified Chinese">收到 · 原文下附简中</span></p>
+              <div class="bubble">
+                <p class="bubble-original" lang="en">Hey! Are you still up for the night market on Friday?</p>
+                <div class="gloss">
+                  <span class="gloss-tag" data-en="Simplified Chinese">简中译文</span>
+                  <p lang="zh-CN">嘿！周五的夜市你还去吗？</p>
+                </div>
+              </div>
+            </li>
+            <li class="msg me" data-msg>
+              <p class="msg-meta"><span class="no" aria-hidden="true">1</span><span data-en="You type in Chinese">你输入中文</span></p>
+              <p class="typed" lang="zh-CN">去呀！要不要先去海湾看日落，再坐末班车回来？</p>
+              <p class="msg-meta msg-meta-sent"><span class="no" aria-hidden="true">2</span><span data-en="Translation sent · English">译文已发出 · 英语</span></p>
+              <p class="bubble bubble-out" lang="en">I’m in! Want to catch the sunset at the bay first, then take the last train back?</p>
+            </li>
+            <li class="msg them" data-msg>
+              <p class="msg-meta"><span class="no" aria-hidden="true">3</span><span data-en="Received · original + Simplified Chinese">收到 · 原文下附简中</span></p>
+              <div class="bubble">
+                <p class="bubble-original" lang="en">Sunset at the bay sounds perfect. I’ll bring a thermos of cocoa.</p>
+                <div class="gloss">
+                  <span class="gloss-tag" data-en="Simplified Chinese">简中译文</span>
+                  <p lang="zh-CN">海湾的日落听着就美。我带一壶热可可。</p>
+                </div>
+              </div>
+            </li>
+            <li class="msg me" data-msg>
+              <p class="msg-meta"><span class="no" aria-hidden="true">1</span><span data-en="You type in Chinese">你输入中文</span></p>
+              <p class="typed" lang="zh-CN">太好了！周五六点半，海湾入口见。</p>
+              <p class="msg-meta msg-meta-sent"><span class="no" aria-hidden="true">2</span><span data-en="Translation sent · English">译文已发出 · 英语</span></p>
+              <p class="bubble bubble-out" lang="en">Perfect! See you at the bay entrance on Friday at 6:30.</p>
+            </li>
+          </ol>
+        </div>
+        <div class="demo-foot">
+          <p data-en="The conversation above is fictional, shown only to illustrate the translation. This page is just a demo — it doesn’t call Google or send anything.">以上对话为虚构示例，仅用于展示翻译效果。本页只是演示，不会调用 Google，也不会发送任何内容。</p>
+          <button class="replay" id="replay" type="button" aria-label="重播示例对话" data-label="Replay the sample conversation" hidden>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 6M20 4v7h-7"/></svg>
+            <span data-en="Replay">重播对话</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="good" id="good-to-know" aria-labelledby="good-title">
+      <div class="route">
+        <svg class="train" viewBox="0 0 44 44" aria-hidden="true">
+          <circle cx="22" cy="22" r="19" fill="currentColor" stroke="none"/>
+          <path d="M22 20v12" stroke="var(--paper)" stroke-width="3.4"/>
+          <circle cx="22" cy="13.5" r="2.3" fill="var(--paper)" stroke="none"/>
+        </svg>
+        <h2 id="good-title" data-en="Good to know">你可能想知道的</h2>
+        <span class="track" aria-hidden="true"><i></i></span>
+      </div>
+      <div class="notes">
+        <div class="note note-privacy">
+          <span class="note-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5M12 14.5v2.5"/></svg>
+          </span>
+          <p class="note-kicker" data-en="Privacy">隐私</p>
+          <h3 data-en="Text to translate is sent to Google">待译文本会发给 Google</h3>
+          <p data-en="Translation is handled by Google Translate. The text that needs translating — the Chinese you type and incoming messages you need rendered in Simplified Chinese — is sent to Google.">翻译由 Google 翻译处理。需要翻译的内容——你输入的中文，以及对方发来、要译成简中的消息——会发送给 Google。</p>
+          <p class="note-tip" data-en="If you’d rather not send something to Google, don’t translate that message with the tool.">如果不想让某段内容发给 Google，就不要用它翻译那段内容。</p>
+        </div>
+        <div class="note">
+          <span class="note-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M4 4h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-6l-5 3.5V17H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z"/><path d="M8 10h.01M12 10h.01M16 10h.01"/></svg>
+          </span>
+          <p class="note-kicker" data-en="Scope &amp; status">适配与身份</p>
+          <h3 data-en="Built for TwoStrangers only">只适配 TwoStrangers</h3>
+          <p data-en="It currently works on TwoStrangers chat pages only. If the site changes, translation may stop working until the tool is adapted again.">目前只针对 TwoStrangers 的聊天页。如果站点改版，翻译可能会暂时失效，需要重新适配。</p>
+          <p class="note-tip" data-en="An independent project by Piko Wave. Not official, and not affiliated with TwoStrangers.">熊宝（Piko Wave）的独立作品。不是官方产品，与 TwoStrangers 没有关联。</p>
+        </div>
+        <div class="note">
+          <span class="note-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M3 12s3.5-6 9-6c2 0 3.7.7 5.1 1.7M21 12s-3.5 6-9 6c-2 0-3.7-.7-5.1-1.7"/><path d="M4 4l16 16"/></svg>
+          </span>
+          <p class="note-kicker" data-en="This page">关于本页</p>
+          <h3 data-en="No accounts, no tracking">没有账号，也不追踪你</h3>
+          <p data-en="This page is pure static HTML: no analytics scripts, no third-party assets, no accounts, and no record of what you click.">这一页是纯静态页面：没有统计脚本，不加载第三方资源，没有账号，也不记录你点了什么。</p>
+          <p class="note-tip" data-en="Switching language or replaying the sample happens entirely on this page and sends no requests.">切换语言、重播示例都只发生在这个页面里，不会向任何地方发请求。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" aria-labelledby="cta-title">
+      <div class="cta-copy">
+        <p class="eyebrow cta-eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span><span data-en="Over to you">轮到你了</span></p>
+        <h2 id="cta-title" data-en="Got a thought after the sample?">看完示例，有想法？</h2>
+        <p data-en="A line that translated oddly, a language you wish it spoke, or just a hello — head back to Piko’s site and say it. Every note counts as feedback.">哪里译得别扭、希望它多会哪种语言，或者只是想打个招呼——回个人站找熊宝，说两句都算反馈。</p>
+        <div class="cta-actions">
+          <a class="action primary" href="../../">
+            <span data-en="Back to Piko Wave">回个人站反馈</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg>
+          </a>
+          <a class="action" href="https://x.com/HeyPikoWave" target="_blank" rel="noopener noreferrer">
+            <span data-en="Say hi on X">去 X 说两句</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>
+          </a>
+        </div>
+      </div>
+      <svg class="cta-art" viewBox="0 0 230 180" aria-hidden="true">
+        <g transform="rotate(-5 80 60)">
+          <rect x="14" y="20" width="132" height="72" rx="30" fill="var(--sun)" stroke="none"/>
+          <path d="M48 88 40 116 70 90Z" fill="var(--sun)" stroke="none"/>
+          <g fill="var(--ink)" stroke="none"><circle cx="56" cy="56" r="5.5"/><circle cx="80" cy="56" r="5.5"/><circle cx="104" cy="56" r="5.5"/></g>
+        </g>
+        <g transform="rotate(4 150 118)">
+          <rect x="72" y="82" width="148" height="76" rx="30" fill="none" stroke="var(--paper)" stroke-width="3.2" opacity=".9"/>
+          <path d="M108 120h76M108 136h48" stroke="var(--paper)" stroke-width="3.2" opacity=".75"/>
+        </g>
+      </svg>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <a href="../../">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg>
+      <span data-en="Back to Piko Wave">回熊宝主页</span>
+    </a>
+    <a href="#top">
+      <span data-en="Back to top">回到顶部</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V4m-7 7 7-7 7 7"/></svg>
+    </a>
+  </footer>
+</body>
+</html>

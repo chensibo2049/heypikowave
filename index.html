@@ -45,12 +45,51 @@
           <span data-en="Find me on X">去 X 找我</span>
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>
         </a>
+        <a class="action" href="#works">
+          <span data-en="Works">作品</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v17m-7-7 7 7 7-7"/></svg>
+        </a>
         <a class="action" href="#notes">
           <span data-en="Last Train Notes">末班车笔记</span>
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v17m-7-7 7 7 7-7"/></svg>
         </a>
       </nav>
     </div>
+    <section id="works" tabindex="-1" aria-labelledby="works-title">
+      <div class="route">
+        <svg class="train" viewBox="0 0 44 44" aria-hidden="true">
+          <path d="M9 5h26a5 5 0 0 1 5 5v14a5 5 0 0 1-5 5H23l-9 8v-8h-5a5 5 0 0 1-5-5V10a5 5 0 0 1 5-5Z" fill="currentColor" stroke="none"/>
+          <g fill="var(--paper)" stroke="none"><circle cx="15" cy="17" r="2.7"/><circle cx="22" cy="17" r="2.7"/><circle cx="29" cy="17" r="2.7"/></g>
+        </svg>
+        <h2 id="works-title" data-en="Works">作品</h2>
+        <span class="track" aria-hidden="true"><i></i></span>
+      </div>
+      <a class="work-card" href="tools/piko-chat-translate/">
+        <span class="work-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M4 4h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-6l-5 3.5V17H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z"/><path d="M8 10h.01M12 10h.01M16 10h.01"/></svg>
+        </span>
+        <span class="work-body">
+          <span class="work-flags">
+            <span class="pill" data-en="Independent · Not official">独立作品 · 非官方</span>
+            <span class="pill" data-en="For TwoStrangers">适配 TwoStrangers</span>
+          </span>
+          <span class="work-title">
+            <strong data-en="Piko Chat Translate">熊宝聊译</strong>
+            <span class="work-alt" data-en="熊宝聊译">Piko Chat Translate</span>
+          </span>
+          <span class="work-desc" data-en="Type in Chinese and it goes out in their language on TwoStrangers. Their messages keep the original, with Simplified Chinese tucked underneath.">在 TwoStrangers 聊天时，中文打进去，译文发出去；对方的消息保留原文，下面附一行简中。</span>
+          <span class="work-more">
+            <span data-en="See how it translates">看看怎么译的</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+          </span>
+        </span>
+        <span class="work-peek" aria-hidden="true">
+          <span class="peek peek-typed" lang="zh-CN">今晚一起看日落？</span>
+          <span class="peek peek-sent" lang="en">Want to watch the sunset together?</span>
+          <span class="peek peek-received"><span lang="en">I’d love that!</span><span class="peek-gloss" lang="zh-CN">我很乐意！</span></span>
+        </span>
+      </a>
+    </section>
     <section id="notes" tabindex="-1" aria-labelledby="station">
       <div class="route">
         <svg class="train" viewBox="0 0 40 44" aria-hidden="true">
