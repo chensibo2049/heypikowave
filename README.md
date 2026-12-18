@@ -1,4 +1,8 @@
-# heypikowave
+# 熊宝 · Piko Wave
+
+![Illustration from the Piko Wave homepage](night.webp)
+
+[Visit the bilingual site](https://heypikowave.pages.dev) · [Follow Piko on X](https://x.com/HeyPikoWave)
 
 Source of **[heypikowave.pages.dev](https://heypikowave.pages.dev)** — the personal site of 熊宝 · Piko Wave.
 
