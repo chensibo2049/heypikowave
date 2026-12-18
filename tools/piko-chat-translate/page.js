@@ -8,6 +8,9 @@ const labels = Array.from(document.querySelectorAll('[data-label]'), node => ({
 const metas = Array.from(document.querySelectorAll('meta[data-en-content]'), node => ({
   node, zh: node.getAttribute('content'), en: node.dataset.enContent
 }));
+// The English title needs a real space between its two nowrap words (for copy/paste, screen readers and line wrapping); it is empty in Chinese.
+const titleSpace = document.createTextNode('');
+document.querySelector('.tool-name-accent').before(titleSpace);
 
 function setLanguage(language) {
   const english = language === 'en';
@@ -23,6 +26,7 @@ function setLanguage(language) {
   for (const { node, zh, en } of metas) {
     node.setAttribute('content', english ? en : zh);
   }
+  titleSpace.data = english ? ' ' : '';
   for (const button of languages.children) {
     button.setAttribute('aria-pressed', String(button.dataset.language === language));
   }

@@ -67,8 +67,6 @@ h1.tool-name .tool-name-accent {
   white-space: nowrap;
 }
 .tool-name-accent { position: relative; isolation: isolate; color: var(--blue); }
-/* Both words are nowrap inline-blocks, so a trailing space in "Piko Chat " is trimmed; this restores the word gap. */
-:lang(en) h1.tool-name .tool-name-ink { padding-right: .2em; }
 .tool-name-accent::before {
   content: "";
   position: absolute;
