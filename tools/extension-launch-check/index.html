@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff9ec">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="x-dns-prefetch-control" content="off">
+  <title data-en="Extension Launch Check · Piko Wave">扩展上架体检 / Extension Launch Check · 熊宝 Piko Wave</title>
+  <meta name="description" content="扩展上架体检是熊宝的免费小工具：粘贴 manifest.json，在浏览器本地检查版本、必填项、图标、权限和访问范围，按「要先改、建议改、手动检查、通过」分组给出结果。不上传、不保存。" data-en-content="Extension Launch Check is a free little tool by Piko Wave: paste manifest.json to check version, required fields, icons, permissions, and site access right in your browser, grouped into Fix first, Suggested, Check by hand, and Passed. Nothing is uploaded or saved.">
+  <link rel="icon" type="image/webp" href="../../avatar.webp">
+  <link rel="stylesheet" href="../../style.css">
+  <link rel="stylesheet" href="page.css">
+  <script defer src="page.js"></script>
+</head>
+<body id="top" class="tool-page check-page">
+  <header class="masthead wrap">
+    <a class="brand" href="../../" aria-label="熊宝 / Piko Wave — 回主页" data-label="Piko Wave — back to home">
+      <img src="../../avatar.webp" alt="" width="256" height="256">
+      <span data-en="Piko Wave">熊宝 / Piko Wave</span>
+    </a>
+    <div class="languages" role="group" aria-label="页面语言" data-label="Page language" hidden>
+      <button type="button" data-language="zh-CN" aria-pressed="true" aria-label="中文" data-label="Chinese" data-en="ZH">中</button>
+      <button type="button" data-language="en" aria-pressed="false" aria-label="英文" data-label="English">EN</button>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <nav class="crumbs" aria-label="面包屑导航" data-label="Breadcrumb">
+      <a class="back-link" href="../../">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg>
+        <span data-en="Back to Piko Wave">回熊宝主页</span>
+      </a>
+      <span class="crumb-sep" aria-hidden="true">/</span>
+      <span data-en="Works">作品</span>
+      <span class="crumb-sep" aria-hidden="true">/</span>
+      <span aria-current="page" data-en="Extension Launch Check">扩展上架体检</span>
+    </nav>
+
+    <section class="tool-hero" aria-labelledby="tool-title">
+      <div class="tool-copy">
+        <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span><span data-en="Independent project · Small tool">独立作品 · 小工具</span></p>
+        <h1 class="tool-name" id="tool-title">
+          <span class="tool-name-main"><span class="tool-name-ink" data-en="Extension Launch">扩展上架</span><span class="tool-name-accent" data-en="Check">体检</span></span>
+          <span class="tool-name-alt tool-name-alt-en" lang="en">Extension Launch Check</span>
+          <span class="tool-name-alt tool-name-alt-zh" lang="zh-CN">扩展上架体检</span>
+        </h1>
+        <p class="tool-lead" data-en="Before you submit an extension, paste in manifest.json and let this page ask what store review will ask first: version, required fields, icons, permissions, and site access.">扩展上架前，把 manifest.json 粘进来，先替商店审核问一遍：版本、必填项、图标、权限、访问范围，哪里会被卡。</p>
+        <ol class="steps">
+          <li>
+            <span class="no" aria-hidden="true">1</span>
+            <div>
+              <span class="step-title" data-en="Paste it, or pick a file">粘贴，或者选文件</span>
+              <p data-en="Drop the whole manifest.json into the box, or choose it from your computer.">把完整的 manifest.json 贴进输入框，或者从电脑里选这个文件。</p>
+            </div>
+          </li>
+          <li>
+            <span class="no" aria-hidden="true">2</span>
+            <div>
+              <span class="step-title" data-en="Press Check">点「检查」</span>
+              <p data-en="Everything runs right here in this page — no upload, no account, no network.">所有判断都在这个页面里完成，不上传、不要账号、不发请求。</p>
+            </div>
+          </li>
+          <li>
+            <span class="no" aria-hidden="true">3</span>
+            <div>
+              <span class="step-title" data-en="Go through four groups">按四组逐条处理</span>
+              <p data-en="Fix first, Suggested, Check by hand, Passed — each finding says what’s off and why it matters.">要先改、建议改、手动检查、通过——每一条都写清哪里不对、为什么。</p>
+            </div>
+          </li>
+        </ol>
+        <ul class="facts" aria-label="工具信息" data-label="Tool facts">
+          <li data-en="Runs in your browser · Uploads nothing · Saves nothing">在浏览器本地检查 · 不上传 · 不保存</li>
+          <li data-en="Zero dependencies · No network requests">零依赖 · 不发网络请求</li>
+          <li data-en="For manifest.json only · Not an official store review">只体检 manifest.json · 不代表商店审核结果</li>
+        </ul>
+      </div>
+
+      <div class="checker" id="checker">
+        <div class="checker-top">
+          <span class="checker-avatar" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2.5"/><path d="M9 4.5V3.5A1.5 1.5 0 0 1 10.5 2h3A1.5 1.5 0 0 1 15 3.5v1"/><path d="m9 12.5 2.2 2.2 4-4.4"/></svg>
+          </span>
+          <span class="checker-who">
+            <strong data-en="manifest.json check-up">manifest.json 体检台</strong>
+            <span data-en="Paste it, check it, see what to fix">贴进来，查一遍，看哪里要先改</span>
+          </span>
+          <span class="checker-flag" data-en="Local only">只在本地</span>
+        </div>
+        <form class="checker-body" id="check-form" aria-label="manifest.json 检查表单" data-label="manifest.json check form" novalidate>
+          <p class="privacy-note">
+            <span class="privacy-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5M12 14.5v2.5"/></svg></span>
+            <span data-en="Checked in your browser. Nothing is uploaded or saved.">在你浏览器本地检查，不上传、不保存。</span>
+          </p>
+          <div class="field-head">
+            <label class="field-label" for="manifest-input"><span class="field-no" aria-hidden="true">1</span><span data-en="manifest.json">manifest.json</span></label>
+            <button type="button" class="file-btn" id="pick-file">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V5m-5 5 5-5 5 5"/><path d="M5 15v3a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-3"/></svg>
+              <span data-en="Choose a file">选择文件</span>
+            </button>
+            <input type="file" id="manifest-file" accept=".json,application/json,text/plain" hidden>
+          </div>
+          <textarea id="manifest-input" class="manifest-input" rows="12" spellcheck="false" autocomplete="off" autocapitalize="off" autocorrect="off" wrap="off"
+            aria-describedby="input-hint"
+            placeholder="在这里粘贴 manifest.json 的全部内容…" data-en-placeholder="Paste the whole manifest.json here…"></textarea>
+          <p class="input-hint" id="input-hint" data-en="You can also choose a local file. Press Ctrl / ⌘ + Enter to check.">也可以点「选择文件」读入本地文件；按 Ctrl / ⌘ + Enter 直接检查。</p>
+          <p class="input-status" id="input-status" role="status" aria-live="polite"></p>
+          <div class="check-actions">
+            <button type="submit" class="btn btn-primary" id="run-check">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg>
+              <span data-en="Check">检查</span>
+            </button>
+            <button type="button" class="btn btn-sample" id="load-sample">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1m0-12.8-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg>
+              <span data-en="Load sample">载入示例</span>
+            </button>
+            <button type="button" class="btn btn-ghost" id="clear-input">
+              <span data-en="Clear">清空</span>
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section class="report" id="report" aria-labelledby="report-title">
+      <div class="route">
+        <svg class="train" viewBox="0 0 44 44" aria-hidden="true">
+          <rect x="5" y="5" width="34" height="34" rx="10" fill="currentColor" stroke="none"/>
+          <path d="m13.5 22.5 6 6 11.5-13" stroke="var(--sun)" stroke-width="3.8" fill="none"/>
+        </svg>
+        <h2 id="report-title" data-en="Check results">检查结果</h2>
+        <span class="track" aria-hidden="true"><i></i></span>
+      </div>
+      <p class="sr-only" id="report-status" role="status" aria-live="polite"></p>
+      <div class="report-body" id="report-body"></div>
+    </section>
+
+    <section class="good" id="good-to-know" aria-labelledby="good-title">
+      <div class="route">
+        <svg class="train" viewBox="0 0 44 44" aria-hidden="true">
+          <circle cx="22" cy="22" r="19" fill="currentColor" stroke="none"/>
+          <path d="M22 20v12" stroke="var(--paper)" stroke-width="3.4"/>
+          <circle cx="22" cy="13.5" r="2.3" fill="var(--paper)" stroke="none"/>
+        </svg>
+        <h2 id="good-title" data-en="Good to know">你可能想知道的</h2>
+        <span class="track" aria-hidden="true"><i></i></span>
+      </div>
+      <div class="notes">
+        <div class="note note-privacy">
+          <span class="note-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5M12 14.5v2.5"/></svg>
+          </span>
+          <p class="note-kicker" data-en="Privacy">隐私</p>
+          <h3 data-en="Checked in your browser. Nothing is uploaded or saved.">在你浏览器本地检查，不上传、不保存。</h3>
+          <p data-en="What you paste and any file you choose are read only on this page. Nothing is sent to a server, written to browser storage, or kept after you close or refresh the tab.">你粘贴的内容和选中的文件只在当前页面里读取：不会发给任何服务器，不会写进浏览器存储，刷新或关掉页面就没了。</p>
+          <p class="note-tip" data-en="Want to be sure? Disconnect from the network and use it — every rule lives in this page’s own script.">想确认的话，断网也能用——所有规则都写在这个页面自己的脚本里。</p>
+        </div>
+        <div class="note">
+          <span class="note-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2.5"/><path d="M9 4.5V3.5A1.5 1.5 0 0 1 10.5 2h3A1.5 1.5 0 0 1 15 3.5v1"/><path d="M9 11h6M9 15h4"/></svg>
+          </span>
+          <p class="note-kicker" data-en="Scope">规则边界</p>
+          <h3 data-en="It checks manifest.json, not your whole listing">只体检 manifest.json，不替你交审核</h3>
+          <p data-en="The checks cover structure and common blockers: valid JSON, manifest_version 3, required fields, version format, name and description length, icons, high-review permissions, site access, and whether action is declared.">检查的是结构和常见卡点：JSON 是否合法、manifest_version 是否为 3、必填字段、版本号格式、名称和简介长度、图标尺寸、高审查权限、访问范围，以及有没有声明 action。</p>
+          <p class="note-tip" data-en="It mirrors common Chrome Web Store requirements and can change as store policies change. The official review decision is always the store’s.">规则按 Chrome 网上应用店的常见要求整理，政策变了它也得跟着变；最终以商店官方审核为准。</p>
+        </div>
+        <div class="note">
+          <span class="note-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="14" rx="2.5"/><circle cx="9" cy="10" r="1.6"/><path d="m4.5 17 4.5-4 3.5 3 3-2.5 4 3.5"/></svg>
+          </span>
+          <p class="note-kicker" data-en="By hand">人工准备</p>
+          <h3 data-en="Screenshots, promo art, and policy are on you">截图、促销图和隐私政策，工具替你看不了</h3>
+          <p data-en="Five things need you in the developer dashboard: at least one screenshot (1280×800 or 640×400), a 440×280 promo tile, a privacy policy link, a purpose for each permission, and a single-purpose statement. They are always listed in Check by hand.">有五项要你自己在开发者后台准备和确认：至少 1 张截图（1280×800 或 640×400）、440×280 促销图、隐私政策链接、权限用途说明、单一用途说明。它们会固定列在「手动检查」里。</p>
+          <p class="note-tip" data-en="New here? Press “Load sample” to see what a full result looks like.">第一次用？点一下「载入示例」，看看一份完整的结果长什么样。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" aria-labelledby="cta-title">
+      <div class="cta-copy">
+        <p class="eyebrow cta-eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span><span data-en="Over to you">轮到你了</span></p>
+        <h2 id="cta-title" data-en="Not sure what a finding means?">体检结果有看不懂的？</h2>
+        <p data-en="Tell Piko which rule is unclear or looks like a false alarm. Head back to the homepage or say hi on X — every note helps.">哪条规则看不懂、哪条觉得误报了，回个人站找熊宝，或者去 X 说两句，都算反馈。</p>
+        <div class="cta-actions">
+          <a class="action primary" href="../../">
+            <span data-en="Back to Piko Wave">回熊宝主页</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg>
+          </a>
+          <a class="action" href="https://x.com/HeyPikoWave" target="_blank" rel="noopener noreferrer">
+            <span data-en="Say hi on X">去 X 说两句</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>
+          </a>
+        </div>
+      </div>
+      <svg class="cta-art" viewBox="0 0 230 180" aria-hidden="true">
+        <g transform="rotate(-5 80 70)">
+          <rect x="28" y="24" width="112" height="132" rx="14" fill="var(--sun)" stroke="none"/>
+          <rect x="46" y="58" width="16" height="16" rx="4" fill="var(--ink)" stroke="none"/>
+          <path d="m50 66 4 4 7-8" stroke="var(--sun)" stroke-width="2.4" fill="none"/>
+          <path d="M70 66h48M46 90h72M46 108h56M46 126h64" stroke="var(--ink)" stroke-width="3.2" opacity=".8"/>
+        </g>
+        <g transform="rotate(6 160 110)">
+          <rect x="110" y="62" width="104" height="98" rx="16" fill="none" stroke="var(--paper)" stroke-width="3.2" opacity=".9"/>
+          <path d="m132 108 10 10 20-24" stroke="var(--paper)" stroke-width="3.6" fill="none" opacity=".9"/>
+          <path d="M172 112h24M172 128h16" stroke="var(--paper)" stroke-width="3.2" opacity=".7"/>
+        </g>
+      </svg>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <a href="../../">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg>
+      <span data-en="Back to Piko Wave">回熊宝主页</span>
+    </a>
+    <a href="#top">
+      <span data-en="Back to top">回到顶部</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V4m-7 7 7-7 7 7"/></svg>
+    </a>
+  </footer>
+</body>
+</html>

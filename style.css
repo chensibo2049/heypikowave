@@ -283,6 +283,47 @@ footer a { gap: .35rem; min-height: 44px; }
   color: var(--blue);
   font-weight: 650;
 }
+.work-card + .work-card { margin-top: clamp(.95rem, 2vw, 1.3rem); }
+.peek-check {
+  display: flex;
+  flex-direction: column;
+  gap: .4rem;
+  width: 100%;
+  min-width: 0;
+  padding: 0;
+}
+.peek-code {
+  display: flex;
+  flex-direction: column;
+  gap: .06rem;
+  width: 100%;
+  min-width: 0;
+  padding: .5rem .68rem;
+  border: 1.3px solid var(--ink);
+  border-radius: .9rem .9rem .9rem .3rem;
+  background: #fffdf7;
+  font: 550 .7rem/1.62 ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", "Courier New", monospace;
+  letter-spacing: -.01em;
+  text-align: left;
+}
+.peek-code-line { display: block; min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; color: var(--ink); }
+.peek-key { color: var(--blue); font-weight: 650; }
+.peek-chips { display: flex; flex-wrap: wrap; gap: .32rem; }
+.peek-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: .22rem;
+  padding: .14rem .5rem;
+  border: 1.3px solid var(--ink);
+  border-radius: 2rem;
+  font-size: .68rem;
+  font-weight: 800;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+.peek-chip-pass { border-color: #1c6b46; background: #e4f4e8; color: #124d32; }
+.peek-chip-note { background: var(--sun); color: var(--ink); }
+.peek-chip-hand { border-color: rgba(22, 83, 198, .5); background: #eef3ff; color: var(--blue); }
 @media (min-width: 64rem) {
   .work-card { grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; column-gap: clamp(1rem, 2.2vw, 1.8rem); }
   .work-peek { display: flex; width: clamp(13rem, 21vw, 16rem); }

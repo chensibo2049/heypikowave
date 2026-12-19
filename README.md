@@ -6,16 +6,18 @@
 
 Source of **[heypikowave.pages.dev](https://heypikowave.pages.dev)** — the personal site of 熊宝 · Piko Wave.
 
-A single static page: bilingual (中文 / EN) homepage + the first *Last Train Notes* entry. No framework, no build step.
+A small static site: the bilingual (中文 / EN) homepage with the first *Last Train Notes* entry, plus little browser-only tool pages under `tools/`. No framework, no build step.
 
 ## Files
 
 | File | What it is |
 |---|---|
-| `index.html` | The page — Chinese copy is the source, English lives in `data-en` attributes |
-| `style.css` | All styles |
+| `index.html` | The homepage — Chinese copy is the source, English lives in `data-en` attributes |
+| `style.css` | All homepage styles |
 | `site.js` | Language switch + copy-handle button |
 | `avatar.webp` · `bay.webp` · `night.webp` | Illustrations |
+| `tools/piko-chat-translate/` | 熊宝聊译 · Piko Chat Translate — work page |
+| `tools/extension-launch-check/` | 扩展上架体检 · Extension Launch Check — browser-only `manifest.json` checker (nothing uploaded or saved) |
 
 ## Run locally
 
